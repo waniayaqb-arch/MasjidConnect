@@ -1,0 +1,19 @@
+
+{
+  "expo": {
+    "name": "MasjidConnect",
+    "slug": "masjidconnect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.masjidconnect.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D3B32"
+      }
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}

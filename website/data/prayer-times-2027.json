@@ -1,0 +1,18 @@
+{
+  "year": 2027,
+  "location": {
+    "city": "Rawalpindi",
+    "country": "Pakistan",
+    "latitude": 33.5651,
+    "longitude": 73.0169,
+    "timezone": "Asia/Karachi",
+    "utc_offset": "+05:00"
+  },
+  "calculation": {
+    "method": "University of Islamic Sciences, Karachi (approximation)",
+    "fajr_angle": 18,
+    "isha_angle": 18,
+    "asr": "Hanafi (shadow factor 2)"
+  },
+  "note": "Daily prayer times are calculated dynamically in js/prayer-times.js. This file documents the settings. Calculated times are estimates and must be checked against the local mosque's official timetable. Jamaat/Iqamah times are mosque-specific."
+}
